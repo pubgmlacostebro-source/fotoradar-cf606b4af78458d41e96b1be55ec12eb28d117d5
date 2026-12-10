@@ -1,5 +1,5 @@
 {
- "checked": 1796841787,
+ "checked": 1796889362,
  "sources": {
   "vk": {
    "title": "ВКонтакте",
@@ -14,7 +14,7 @@
   "tg_public": {
    "title": "Telegram: открытые чаты",
    "ok": true,
-   "note": "chatphotomeet: checked 48, last post 40383; rusvacant_ekb: checked 48, last post 342139"
+   "note": "chatphotomeet: checked 32, last post 40384; rusvacant_ekb: checked 32, last post 342145"
   },
   "tg_chats": {
    "title": "Telegram: дополнительные чаты (API)",
@@ -23,13 +23,13 @@
   },
   "rss": {
    "title": "FL.ru",
-   "ok": true,
-   "note": ""
+   "ok": false,
+   "note": "FL.ru: HTTP Error 403: Forbidden"
   },
   "profi": {
    "title": "Профи.ру",
    "ok": true,
-   "note": "Открытые заказы: 3"
+   "note": "Открытые заказы: 2"
   },
   "hh_web": {
    "title": "hh.ru",
