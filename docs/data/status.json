@@ -1,5 +1,5 @@
 {
- "checked": 1797662482,
+ "checked": 1797684566,
  "sources": {
   "vk": {
    "title": "ВКонтакте",
@@ -9,12 +9,12 @@
   "tg_web": {
    "title": "Telegram-каналы",
    "ok": true,
-   "note": "Доступно 21/21 каналов; проверено 400 постов"
+   "note": "Доступно 21/21 каналов; проверено 387 постов"
   },
   "tg_public": {
    "title": "Telegram: открытые чаты",
    "ok": true,
-   "note": "chatphotomeet: checked 16, last post 40451; rusvacant_ekb: checked 32, last post 342333"
+   "note": "chatphotomeet: checked 32, last post 40458; rusvacant_ekb: checked 32, last post 342345"
   },
   "tg_chats": {
    "title": "Telegram: дополнительные чаты (API)",
@@ -29,7 +29,7 @@
   "profi": {
    "title": "Профи.ру",
    "ok": true,
-   "note": "Открытые заказы: 1"
+   "note": "Открытые заказы: 2"
   },
   "hh_web": {
    "title": "hh.ru",
