@@ -1,5 +1,5 @@
 {
- "checked": 1798018186,
+ "checked": 1798044599,
  "sources": {
   "vk": {
    "title": "ВКонтакте",
@@ -9,12 +9,12 @@
   "tg_web": {
    "title": "Telegram-каналы",
    "ok": true,
-   "note": "Доступно 21/21 каналов; проверено 362 постов"
+   "note": "Доступно 21/21 каналов; проверено 356 постов"
   },
   "tg_public": {
    "title": "Telegram: открытые чаты",
    "ok": true,
-   "note": "chatphotomeet: checked 32, last post 40480; rusvacant_ekb: checked 48, last post 342417"
+   "note": "chatphotomeet: checked 32, last post 40485; rusvacant_ekb: checked 32, last post 342423"
   },
   "tg_chats": {
    "title": "Telegram: дополнительные чаты (API)",
@@ -34,7 +34,7 @@
   "hh_web": {
    "title": "hh.ru",
    "ok": true,
-   "note": "Открытые страницы: проверено 12, подходят 5; ошибки 0. Только фотографы в Екатеринбурге за последние 72 часа."
+   "note": "Открытые страницы: проверено 12, подходят 7; ошибки 0. Только фотографы в Екатеринбурге за последние 72 часа."
   },
   "zarplata_web": {
    "title": "Зарплата.ру",
@@ -43,8 +43,8 @@
   },
   "jobs": {
    "title": "Работа России",
-   "ok": false,
-   "note": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "note": "Проверено 8 вакансий; подходят 0"
   }
  }
 }
