@@ -1,5 +1,5 @@
 {
- "checked": 1798160508,
+ "checked": 1798184240,
  "sources": {
   "vk": {
    "title": "ВКонтакте",
@@ -14,7 +14,7 @@
   "tg_public": {
    "title": "Telegram: открытые чаты",
    "ok": true,
-   "note": "chatphotomeet: checked 16, last post 40487; rusvacant_ekb: checked 32, last post 342434"
+   "note": "chatphotomeet: checked 16, last post 40487; rusvacant_ekb: checked 32, last post 342444"
   },
   "tg_chats": {
    "title": "Telegram: дополнительные чаты (API)",
