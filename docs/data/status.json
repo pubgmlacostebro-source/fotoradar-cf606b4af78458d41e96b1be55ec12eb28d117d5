@@ -1,5 +1,5 @@
 {
- "checked": 1798245097,
+ "checked": 1798266960,
  "sources": {
   "vk": {
    "title": "ВКонтакте",
@@ -9,12 +9,12 @@
   "tg_web": {
    "title": "Telegram-каналы",
    "ok": true,
-   "note": "Доступно 21/21 каналов; проверено 343 постов"
+   "note": "Доступно 21/21 каналов; проверено 324 постов"
   },
   "tg_public": {
    "title": "Telegram: открытые чаты",
    "ok": true,
-   "note": "chatphotomeet: checked 16, last post 40494; rusvacant_ekb: checked 16, last post 342456"
+   "note": "chatphotomeet: checked 16, last post 40494; rusvacant_ekb: checked 32, last post 342462"
   },
   "tg_chats": {
    "title": "Telegram: дополнительные чаты (API)",
@@ -34,7 +34,7 @@
   "hh_web": {
    "title": "hh.ru",
    "ok": true,
-   "note": "Открытые страницы: проверено 12, подходят 7; ошибки 0. Только фотографы в Екатеринбурге за последние 72 часа."
+   "note": "Открытые страницы: проверено 12, подходят 6; ошибки 0. Только фотографы в Екатеринбурге за последние 72 часа."
   },
   "zarplata_web": {
    "title": "Зарплата.ру",
