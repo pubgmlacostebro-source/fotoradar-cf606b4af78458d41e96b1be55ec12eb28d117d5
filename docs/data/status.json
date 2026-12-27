@@ -1,5 +1,5 @@
 {
- "checked": 1798323410,
+ "checked": 1798335611,
  "sources": {
   "vk": {
    "title": "ВКонтакте",
@@ -24,7 +24,7 @@
   "rss": {
    "title": "FL.ru",
    "ok": false,
-   "note": "FL.ru: HTTP Error 403: Forbidden"
+   "note": "FL.ru: <urlopen error [Errno -2] Name or service not known>"
   },
   "profi": {
    "title": "Профи.ру",
@@ -43,8 +43,8 @@
   },
   "jobs": {
    "title": "Работа России",
-   "ok": true,
-   "note": "Проверено 8 вакансий; подходят 0"
+   "ok": false,
+   "note": "TimeoutError: The read operation timed out"
   }
  }
 }
