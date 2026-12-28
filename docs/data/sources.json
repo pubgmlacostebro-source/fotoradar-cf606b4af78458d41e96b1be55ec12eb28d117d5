@@ -1,5 +1,5 @@
 {
- "checked": 1798453677,
+ "checked": 1798491599,
  "sources": [
   {
    "id": "vk_api",
@@ -7,7 +7,7 @@
    "url": "https://vk.com/search",
    "kind": "VK",
    "ok": false,
-   "checked": 1798453677,
+   "checked": 1798491599,
    "scanned": 0,
    "matched": 0,
    "latest": 0,
@@ -19,10 +19,10 @@
    "url": "https://t.me/mama_ekb",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453678,
+   "checked": 1798491600,
    "scanned": 14,
    "matched": 0,
-   "latest": 1798341075,
+   "latest": 1798460135,
    "note": ""
   },
   {
@@ -31,7 +31,7 @@
    "url": "https://t.me/tfpekb1",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453678,
+   "checked": 1798491600,
    "scanned": 14,
    "matched": 0,
    "latest": 1794836726,
@@ -43,10 +43,10 @@
    "url": "https://t.me/poisk_ekat",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453678,
+   "checked": 1798491601,
    "scanned": 21,
    "matched": 0,
-   "latest": 1798449712,
+   "latest": 1798464712,
    "note": ""
   },
   {
@@ -55,10 +55,10 @@
    "url": "https://t.me/vakansii_ekbz",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453678,
+   "checked": 1798491601,
    "scanned": 40,
    "matched": 0,
-   "latest": 1798450175,
+   "latest": 1798481380,
    "note": ""
   },
   {
@@ -67,7 +67,7 @@
    "url": "https://t.me/rabota_ekaterinburgs",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453678,
+   "checked": 1798491601,
    "scanned": 20,
    "matched": 0,
    "latest": 1797964735,
@@ -79,10 +79,10 @@
    "url": "https://t.me/ekaterinburg_rabotaa",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453679,
+   "checked": 1798491601,
    "scanned": 20,
    "matched": 0,
-   "latest": 1798452197,
+   "latest": 1798463180,
    "note": ""
   },
   {
@@ -91,7 +91,7 @@
    "url": "https://t.me/rabotavekaterinburge",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453679,
+   "checked": 1798491602,
    "scanned": 20,
    "matched": 0,
    "latest": 1794217750,
@@ -103,10 +103,10 @@
    "url": "https://t.me/withababy",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453679,
-   "scanned": 4,
+   "checked": 1798491602,
+   "scanned": 6,
    "matched": 0,
-   "latest": 1798215709,
+   "latest": 1798464618,
    "note": ""
   },
   {
@@ -115,10 +115,10 @@
    "url": "https://t.me/Smirnovskie",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453679,
-   "scanned": 10,
+   "checked": 1798491602,
+   "scanned": 8,
    "matched": 0,
-   "latest": 1798358078,
+   "latest": 1798482233,
    "note": ""
   },
   {
@@ -127,7 +127,7 @@
    "url": "https://t.me/okz_mom",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453680,
+   "checked": 1798491602,
    "scanned": 6,
    "matched": 0,
    "latest": 1798322702,
@@ -139,7 +139,7 @@
    "url": "https://t.me/Ekaterinburg_moms",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453680,
+   "checked": 1798491603,
    "scanned": 20,
    "matched": 0,
    "latest": 1798441337,
@@ -151,7 +151,7 @@
    "url": "https://t.me/photomeetekb",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453680,
+   "checked": 1798491603,
    "scanned": 4,
    "matched": 0,
    "latest": 1794316108,
@@ -163,10 +163,10 @@
    "url": "https://t.me/rusvacant",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453680,
+   "checked": 1798491603,
    "scanned": 20,
    "matched": 0,
-   "latest": 1797867000,
+   "latest": 1798472467,
    "note": ""
   },
   {
@@ -175,10 +175,10 @@
    "url": "https://t.me/photomodelmsk",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453680,
-   "scanned": 10,
+   "checked": 1798491603,
+   "scanned": 11,
    "matched": 0,
-   "latest": 1798449421,
+   "latest": 1798479005,
    "note": ""
   },
   {
@@ -187,7 +187,7 @@
    "url": "https://t.me/photomodelspb",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453680,
+   "checked": 1798491604,
    "scanned": 9,
    "matched": 0,
    "latest": 1798395201,
@@ -199,10 +199,10 @@
    "url": "https://t.me/vacancysmm",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453681,
+   "checked": 1798491604,
    "scanned": 20,
    "matched": 0,
-   "latest": 1798448479,
+   "latest": 1798463362,
    "note": ""
   },
   {
@@ -211,10 +211,10 @@
    "url": "https://t.me/worldeventjob",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453681,
+   "checked": 1798491604,
    "scanned": 20,
    "matched": 0,
-   "latest": 1798447250,
+   "latest": 1798477226,
    "note": ""
   },
   {
@@ -223,7 +223,7 @@
    "url": "https://t.me/tfprus",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453681,
+   "checked": 1798491604,
    "scanned": 7,
    "matched": 0,
    "latest": 1798448206,
@@ -235,7 +235,7 @@
    "url": "https://t.me/dnevnikactor",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453681,
+   "checked": 1798491605,
    "scanned": 6,
    "matched": 0,
    "latest": 1796198192,
@@ -247,10 +247,10 @@
    "url": "https://t.me/normrabota",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453681,
+   "checked": 1798491605,
    "scanned": 12,
    "matched": 0,
-   "latest": 1798214402,
+   "latest": 1798459201,
    "note": ""
   },
   {
@@ -259,7 +259,7 @@
    "url": "https://t.me/freelancer_tg",
    "kind": "Telegram-канал",
    "ok": true,
-   "checked": 1798453681,
+   "checked": 1798491605,
    "scanned": 15,
    "matched": 0,
    "latest": 1795619261,
@@ -271,8 +271,8 @@
    "url": "https://t.me/chatphotomeet",
    "kind": "Telegram-чат",
    "ok": true,
-   "checked": 1798453684,
-   "scanned": 32,
+   "checked": 1798491607,
+   "scanned": 16,
    "matched": 0,
    "latest": 0,
    "note": "Последний доступный номер: 40513"
@@ -283,11 +283,11 @@
    "url": "https://t.me/rusvacant_ekb",
    "kind": "Telegram-чат",
    "ok": true,
-   "checked": 1798453686,
+   "checked": 1798491611,
    "scanned": 32,
    "matched": 0,
    "latest": 0,
-   "note": "Последний доступный номер: 342498"
+   "note": "Последний доступный номер: 342506"
   },
   {
    "id": "profi",
@@ -295,8 +295,8 @@
    "url": "https://profi.ru/geo-ekt/rabota/krasota/rabota-sportivnym-fotografom/",
    "kind": "Заказы",
    "ok": true,
-   "checked": 1798453689,
-   "scanned": 3,
+   "checked": 1798491615,
+   "scanned": 2,
    "matched": 1,
    "latest": 1798312213,
    "note": "Открытая страница; отклик может требовать регистрации и оплаты на Профи.ру"
@@ -307,11 +307,11 @@
    "url": "https://ekaterinburg.hh.ru/vacancies/fotograf",
    "kind": "Вакансии",
    "ok": true,
-   "checked": 1798453695,
+   "checked": 1798491622,
    "scanned": 12,
-   "matched": 4,
-   "latest": 1798447725,
-   "note": "Открытые страницы: проверено 12, подходят 4; ошибки 0. Только фотографы в Екатеринбурге за последние 72 часа."
+   "matched": 5,
+   "latest": 1798455737,
+   "note": "Открытые страницы: проверено 12, подходят 5; ошибки 0. Только фотографы в Екатеринбурге за последние 72 часа."
   },
   {
    "id": "zarplata_web",
@@ -319,7 +319,7 @@
    "url": "https://ekaterinburg.zarplata.ru/vacancies/fotograf",
    "kind": "Вакансии",
    "ok": true,
-   "checked": 1798453700,
+   "checked": 1798491630,
    "scanned": 10,
    "matched": 2,
    "latest": 1798447593,
@@ -327,15 +327,15 @@
   },
   {
    "id": "trudvsem",
-   "title": "Работа России",
+   "title": "Работа России — фотограф, Екатеринбург",
    "url": "https://trudvsem.ru/vacancy/search",
    "kind": "Вакансии",
-   "ok": false,
-   "checked": 1798453736,
-   "scanned": 0,
+   "ok": true,
+   "checked": 1798491660,
+   "scanned": 8,
    "matched": 0,
    "latest": 0,
-   "note": "TimeoutError"
+   "note": "Только адреса в Екатеринбурге; по дате публикации"
   }
  ]
 }
