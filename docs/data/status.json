@@ -1,5 +1,5 @@
 {
- "checked": 1798828193,
+ "checked": 1798848026,
  "sources": {
   "vk": {
    "title": "ВКонтакте",
@@ -9,7 +9,7 @@
   "tg_web": {
    "title": "Telegram-каналы",
    "ok": true,
-   "note": "Доступно 21/21 каналов; проверено 364 постов"
+   "note": "Доступно 21/21 каналов; проверено 378 постов"
   },
   "tg_public": {
    "title": "Telegram: открытые чаты",
@@ -43,8 +43,8 @@
   },
   "jobs": {
    "title": "Работа России",
-   "ok": true,
-   "note": "Проверено 8 вакансий; подходят 0"
+   "ok": false,
+   "note": "TimeoutError: The read operation timed out"
   }
  }
 }
